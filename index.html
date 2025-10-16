@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Barbearia Dom Lourenço - O lugar para grandes homens! Atendimento personalizado, cortes masculinos e infantis.">
+    <title>Barbearia Dom Lourenço - O Lugar Para Grandes Homens</title>
+    
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- ======================================== -->
+    <!-- HEADER / NAVEGAÇÃO -->
+    <!-- Cabeçalho fixo com logo e links -->
+    <!-- EDITE: Links do menu, logo -->
+    <!-- ======================================== -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo da barbearia -->
+                <div class="logo">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Po9scv1b7oaBrVtjTglvuYNwsS7do2.png" alt="Logo Barbearia Dom Lourenço">
+                </div>
+                
+                <!-- Menu de navegação -->
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Início</a></li>
+                        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                        <li><a href="#galeria" class="nav-link">Galeria</a></li>
+                        <li><a href="#localizacao" class="nav-link">Localização</a></li>
+                        <li><a href="#contato" class="nav-link">Contato</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Botão do menu mobile -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================== -->
+    <!-- SEÇÃO HERO (PRINCIPAL) -->
+    <!-- Imagem de destaque com título e CTA -->
+    <!-- EDITE: Título, subtítulo, botões -->
+    <!-- ======================================== -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-image">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-5NJSGdxUDfuBiOqpFsFQgP5KhdRoHI.png" alt="Barbearia Dom Lourenço">
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Barbearia Dom Lourenço</h1>
+                <p class="hero-subtitle">O lugar para grandes homens!</p>
+                <div class="hero-buttons">
+                    <!-- EDITE O NÚMERO: 5534996340151 -->
+                    <a href="https://wa.me/5534996340151" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-whatsapp"></i> Agendar pelo WhatsApp
+                    </a>
+                    <a href="#servicos" class="btn btn-secondary">Nossos Serviços</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- SEÇÃO SOBRE -->
+    <!-- Informações sobre a barbearia -->
+    <!-- EDITE: Textos descritivos, horários -->
+    <!-- ======================================== -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre Nós</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h3>O Lugar Para Grandes Homens</h3>
+                    <p>Na Barbearia Dom Lourenço, oferecemos muito mais do que um simples corte de cabelo. Proporcionamos uma experiência completa de cuidado masculino em um ambiente sofisticado e acolhedor.</p>
+                    <ul class="sobre-features">
+                        <li><i class="fas fa-check-circle"></i> Atendimento Personalizado</li>
+                        <li><i class="fas fa-check-circle"></i> Cortes Masculinos e Infantis</li>
+                        <li><i class="fas fa-check-circle"></i> Bebida Gelada Cortesia</li>
+                        <li><i class="fas fa-check-circle"></i> Profissionais Qualificados</li>
+                    </ul>
+                    <div class="sobre-horario">
+                        <i class="far fa-clock"></i>
+                        <div>
+                            <strong>Horário de Funcionamento:</strong>
+                            <p>Segunda a Sábado | 8:00 às 19:30</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-KuuEXz15LaEQbC0xZevcq5I0pjCoCg.png" alt="Fachada Barbearia Dom Lourenço">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- SEÇÃO SERVIÇOS -->
+    <!-- Cards com os serviços oferecidos -->
+    <!-- EDITE: Títulos, descrições -->
+    <!-- ======================================== -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossos Serviços</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Serviços de qualidade para você ficar impecável</p>
+            </div>
+            <div class="servicos-grid">
+                
+                <!-- Card de Serviço 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3 class="service-title">Corte Masculino</h3>
+                    <p class="service-description">Cortes modernos e clássicos executados com precisão e técnica profissional.</p>
+                </div>
+                
+                <!-- Card de Serviço 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3 class="service-title">Corte Infantil</h3>
+                    <p class="service-description">Atendimento especial para crianças em ambiente acolhedor e divertido.</p>
+                </div>
+                
+                <!-- Card de Serviço 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-male"></i>
+                    </div>
+                    <h3 class="service-title">Barba</h3>
+                    <p class="service-description">Aparar, modelar e finalizar sua barba com produtos de alta qualidade.</p>
+                </div>
+                
+                <!-- Card de Serviço 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3 class="service-title">Tratamentos</h3>
+                    <p class="service-description">Hidratação, relaxamento e cuidados especiais para cabelo e barba.</p>
+                </div>
+                
+                <!-- Card de Serviço 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title">Pigmentação</h3>
+                    <p class="service-description">Coloração e pigmentação de cabelo e barba com técnicas modernas.</p>
+                </div>
+                
+                <!-- Card de Serviço 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="service-title">Atendimento VIP</h3>
+                    <p class="service-description">Experiência completa com bebida gelada e atendimento personalizado.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- SEÇÃO GALERIA -->
+    <!-- Fotos dos trabalhos realizados -->
+    <!-- EDITE: Adicione ou remova imagens -->
+    <!-- ======================================== -->
+    <section class="galeria" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeria de Trabalhos</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Confira alguns dos nossos trabalhos</p>
+            </div>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-SnUynkCYTki9U5NHUMfSSNgh4mzD1G.png" alt="Corte masculino 1">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-YAlfaCf417e5cFW22cj1Io69qgJkO6.png" alt="Corte masculino 2">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-4K3FH5x7KldqznCLNk3N7ZBjdxufll.png" alt="Corte masculino 3">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-yWcpYxnvCCkAWJHruPrjRl1rEtoiaC.png" alt="Corte infantil">
+                    <div class="galeria-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para zoom das imagens da galeria -->
+    <div class="modal-galeria" id="modalGaleria">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img class="modal-content" id="modalImg" alt="Imagem ampliada">
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SEÇÃO LOCALIZAÇÃO -->
+    <!-- Mapa do Google Maps incorporado -->
+    <!-- EDITE: Iframe do mapa se necessário -->
+    <!-- ======================================== -->
+    <section class="localizacao" id="localizacao">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossa Localização</h2>
+                <div class="section-divider"></div>
+                <p class="section-description">Venha nos visitar!</p>
+            </div>
+            <div class="mapa-container">
+                <!-- Google Maps Embed -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2980.3810224426725!2d-47.974623665702495!3d-19.75326047617754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f17.0!3m3!1m2!1s0x94bad1ebd4869e69%3A0x7f4bccb4667ae92f!2sBarbearia%20Dom%20Louren%C3%A7o!5e0!3m2!1spt-BR!2sbr!4v1760623127455!5m2!1spt-BR!2sbr"
+                    width="600"
+                    height="450"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- SEÇÃO CONTATO -->
+    <!-- Informações de contato e redes sociais -->
+    <!-- EDITE: Telefone, Instagram, horários -->
+    <!-- ======================================== -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Entre em Contato</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="contato-content">
+                
+                <!-- Card WhatsApp -->
+                <div class="contato-card">
+                    <div class="contato-icon whatsapp-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>(34) 9 9634-0151</p>
+                    <a href="https://wa.me/5534996340151" target="_blank" class="btn btn-small">Enviar Mensagem</a>
+                </div>
+                
+                <!-- Card Instagram -->
+                <div class="contato-card">
+                    <div class="contato-icon instagram-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>@barbeariadomlourenco</p>
+                    <a href="https://www.instagram.com/barbeariadomlourenco" target="_blank" class="btn btn-small">Seguir no Instagram</a>
+                </div>
+                
+                <!-- Card Horário -->
+                <div class="contato-card">
+                    <div class="contato-icon horario-icon">
+                        <i class="far fa-clock"></i>
+                    </div>
+                    <h3>Horário</h3>
+                    <p>Segunda a Sábado</p>
+                    <p><strong>8:00 às 19:30</strong></p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================== -->
+    <!-- FOOTER (RODAPÉ) -->
+    <!-- Informações finais e créditos -->
+    <!-- ======================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-Po9scv1b7oaBrVtjTglvuYNwsS7do2.png" alt="Logo Barbearia Dom Lourenço">
+                </div>
+                <p>&copy; 2025 Barbearia Dom Lourenço. Todos os direitos reservados.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/5534996340151" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/barbeariadomlourenco" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================== -->
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <!-- Botão fixo no canto da tela -->
+    <!-- EDITE: Link do WhatsApp se necessário -->
+    <!-- ======================================== -->
+    <a href="https://wa.me/5534996340151" class="whatsapp-float" target="_blank" aria-label="Contato WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ======================================== -->
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <!-- Aparece quando o usuário rola a página -->
+    <!-- ======================================== -->
+    <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Link para o arquivo JavaScript externo -->
+    <script src="main.js"></script>
+</body>
+</html>

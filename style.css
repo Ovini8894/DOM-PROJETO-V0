@@ -1,0 +1,837 @@
+/* ========================================
+   ARQUIVO CSS - BARBEARIA DOM LOURENÇO
+   Estilos para o site da barbearia
+   
+   COMO EDITAR:
+   - Cores: Veja a seção :root abaixo
+   - Fontes: Altere font-family nas classes
+   - Espaçamentos: Ajuste padding e margin
+   - Tamanhos: Modifique width, height, font-size
+======================================== */
+
+/* ========================================
+   VARIÁVEIS CSS (CORES E CONFIGURAÇÕES)
+   → Edite aqui para mudar as cores do site
+======================================== */
+:root {
+  /* Cores principais inspiradas na logo */
+  --cor-primaria: #1a2332; /* Azul marinho escuro */
+  --cor-secundaria: #c41e3a; /* Vermelho */
+  --cor-destaque: #d4af37; /* Dourado */
+  --cor-clara: #f5f5f5; /* Cinza claro */
+  --cor-branca: #ffffff; /* Branco */
+  --cor-texto: #333333; /* Texto escuro */
+  --cor-texto-claro: #666666; /* Texto cinza */
+
+  /* Sombras */
+  --sombra-leve: 0 2px 10px rgba(0, 0, 0, 0.1);
+  --sombra-media: 0 4px 20px rgba(0, 0, 0, 0.15);
+  --sombra-forte: 0 8px 30px rgba(0, 0, 0, 0.2);
+
+  /* Transições */
+  --transicao: all 0.3s ease;
+}
+
+/* ========================================
+   RESET E CONFIGURAÇÕES GLOBAIS
+   Normalização de estilos do navegador
+======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--cor-texto);
+  background-color: var(--cor-branca);
+  overflow-x: hidden;
+}
+
+/* Container principal - centraliza o conteúdo */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ========================================
+   HEADER / NAVEGAÇÃO
+   Cabeçalho fixo no topo da página
+======================================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--cor-primaria);
+  box-shadow: var(--sombra-media);
+  z-index: 1000;
+  transition: var(--transicao);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+
+/* Logo */
+.logo img {
+  height: 60px;
+  width: auto;
+  /* Removendo fundo preto da logo */
+  background: transparent;
+  mix-blend-mode: lighten;
+}
+
+/* Menu de navegação */
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-link {
+  color: var(--cor-branca);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--transicao);
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--cor-destaque);
+  transition: var(--transicao);
+}
+
+.nav-link:hover {
+  color: var(--cor-destaque);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Botão do menu mobile (hamburguer) */
+.mobile-menu-btn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.mobile-menu-btn span {
+  width: 25px;
+  height: 3px;
+  background-color: var(--cor-branca);
+  transition: var(--transicao);
+}
+
+/* ========================================
+   SEÇÃO HERO (PRINCIPAL)
+   Primeira seção com imagem de destaque
+======================================== */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 90px;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(26, 35, 50, 0.9) 0%, rgba(26, 35, 50, 0.7) 100%);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  color: var(--cor-branca);
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+  color: var(--cor-destaque);
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ========================================
+   BOTÕES
+   Estilos para todos os botões do site
+======================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transicao);
+}
+
+.btn-primary {
+  background-color: var(--cor-secundaria);
+  color: var(--cor-branca);
+}
+
+.btn-primary:hover {
+  background-color: #a01828;
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-media);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--cor-branca);
+  border: 2px solid var(--cor-branca);
+}
+
+.btn-secondary:hover {
+  background-color: var(--cor-branca);
+  color: var(--cor-primaria);
+}
+
+.btn-small {
+  padding: 10px 20px;
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   SEÇÕES GERAIS
+   Estilos compartilhados entre seções
+======================================== */
+section {
+  padding: 80px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: var(--cor-primaria);
+  margin-bottom: 15px;
+}
+
+.section-divider {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-destaque));
+  margin: 0 auto 20px;
+}
+
+.section-description {
+  font-size: 1.1rem;
+  color: var(--cor-texto-claro);
+}
+
+/* ========================================
+   SEÇÃO SOBRE
+   Informações sobre a barbearia
+======================================== */
+.sobre {
+  background-color: var(--cor-clara);
+}
+
+.sobre-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.sobre-text h3 {
+  font-size: 2rem;
+  color: var(--cor-primaria);
+  margin-bottom: 20px;
+}
+
+.sobre-text p {
+  font-size: 1.1rem;
+  color: var(--cor-texto-claro);
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.sobre-features {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.sobre-features li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.sobre-features i {
+  color: var(--cor-secundaria);
+  font-size: 1.3rem;
+}
+
+.sobre-horario {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--cor-branca);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: var(--sombra-leve);
+}
+
+.sobre-horario i {
+  font-size: 2.5rem;
+  color: var(--cor-destaque);
+}
+
+.sobre-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: var(--sombra-media);
+}
+
+/* ========================================
+   SEÇÃO SERVIÇOS
+   Cards com os serviços oferecidos
+======================================== */
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background-color: var(--cor-branca);
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: var(--sombra-leve);
+  text-align: center;
+  transition: var(--transicao);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--sombra-forte);
+}
+
+.service-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  background: linear-gradient(135deg, var(--cor-secundaria), var(--cor-destaque));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-icon i {
+  font-size: 2rem;
+  color: var(--cor-branca);
+}
+
+.service-title {
+  font-size: 1.5rem;
+  color: var(--cor-primaria);
+  margin-bottom: 15px;
+}
+
+.service-description {
+  color: var(--cor-texto-claro);
+  line-height: 1.6;
+}
+
+/* ========================================
+   SEÇÃO GALERIA
+   Grid de fotos dos trabalhos
+======================================== */
+.galeria {
+  background-color: var(--cor-clara);
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.galeria-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  aspect-ratio: 1 / 1;
+}
+
+.galeria-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transicao);
+}
+
+.galeria-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 35, 50, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: var(--transicao);
+}
+
+.galeria-overlay i {
+  font-size: 3rem;
+  color: var(--cor-branca);
+}
+
+.galeria-item:hover img {
+  transform: scale(1.1);
+}
+
+.galeria-item:hover .galeria-overlay {
+  opacity: 1;
+}
+
+/* ========================================
+   SEÇÃO LOCALIZAÇÃO
+   Mapa do Google Maps
+======================================== */
+.mapa-container {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--sombra-media);
+}
+
+.mapa-container iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+}
+
+/* ========================================
+   SEÇÃO CONTATO
+   Cards de contato (WhatsApp, Instagram, Horário)
+======================================== */
+.contato {
+  background-color: var(--cor-clara);
+}
+
+.contato-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.contato-card {
+  background-color: var(--cor-branca);
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: var(--sombra-leve);
+  text-align: center;
+  transition: var(--transicao);
+}
+
+.contato-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-media);
+}
+
+.contato-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contato-icon i {
+  font-size: 2.5rem;
+  color: var(--cor-branca);
+}
+
+.whatsapp-icon {
+  background-color: #25d366;
+}
+
+.instagram-icon {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.horario-icon {
+  background-color: var(--cor-destaque);
+}
+
+.contato-card h3 {
+  font-size: 1.5rem;
+  color: var(--cor-primaria);
+  margin-bottom: 10px;
+}
+
+.contato-card p {
+  color: var(--cor-texto-claro);
+  margin-bottom: 20px;
+}
+
+/* ========================================
+   FOOTER (RODAPÉ)
+   Informações finais e redes sociais
+======================================== */
+.footer {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branca);
+  padding: 40px 0;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-logo img {
+  height: 60px;
+  width: auto;
+  /* Removendo fundo preto da logo no footer */
+  background: transparent;
+  mix-blend-mode: lighten;
+}
+
+.footer-social {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-social a {
+  width: 45px;
+  height: 45px;
+  background-color: var(--cor-secundaria);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cor-branca);
+  font-size: 1.5rem;
+  transition: var(--transicao);
+}
+
+.footer-social a:hover {
+  background-color: var(--cor-destaque);
+  transform: translateY(-3px);
+}
+
+/* ========================================
+   BOTÃO FLUTUANTE DO WHATSAPP
+   Botão fixo no canto inferior direito
+======================================== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cor-branca);
+  font-size: 2rem;
+  box-shadow: var(--sombra-forte);
+  z-index: 999;
+  transition: var(--transicao);
+  animation: pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  background-color: #20ba5a;
+}
+
+/* Animação de pulso para o botão do WhatsApp */
+@keyframes pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+  }
+}
+
+/* ========================================
+   BOTÃO VOLTAR AO TOPO
+   Aparece quando o usuário rola a página
+======================================== */
+.scroll-top {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 50px;
+  height: 50px;
+  background-color: var(--cor-secundaria);
+  border: none;
+  border-radius: 50%;
+  color: var(--cor-branca);
+  font-size: 1.5rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transicao);
+  z-index: 999;
+}
+
+.scroll-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-top:hover {
+  background-color: var(--cor-destaque);
+  transform: translateY(-5px);
+}
+
+/* ========================================
+   MODAL DA GALERIA
+   Lightbox para ampliar imagens
+======================================== */
+.modal-galeria {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  animation: fadeIn 0.3s ease;
+}
+
+.modal-galeria.show {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  animation: zoomIn 0.3s ease;
+}
+
+.modal-close {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  color: var(--cor-branca);
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: var(--transicao);
+  z-index: 10000;
+}
+
+.modal-close:hover {
+  color: var(--cor-destaque);
+  transform: scale(1.2);
+}
+
+/* Animações do modal */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS
+   Ajustes para telas médias (até 768px)
+======================================== */
+@media (max-width: 768px) {
+  /* Menu mobile */
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .nav {
+    position: fixed;
+    top: 90px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 90px);
+    background-color: var(--cor-primaria);
+    transition: var(--transicao);
+  }
+
+  .nav.active {
+    left: 0;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    gap: 20px;
+  }
+
+  /* Hero */
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  /* Sobre */
+  .sobre-content {
+    grid-template-columns: 1fr;
+  }
+
+  /* Seções */
+  .section-title {
+    font-size: 2rem;
+  }
+}
+
+/* ========================================
+   RESPONSIVIDADE - MOBILE
+   Ajustes para telas pequenas (até 480px)
+======================================== */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .servicos-grid,
+  .galeria-grid,
+  .contato-content {
+    grid-template-columns: 1fr;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .scroll-top {
+    width: 45px;
+    height: 45px;
+    bottom: 20px;
+    left: 20px;
+  }
+}
+
+* {
+  text-decoration: none;
+}
